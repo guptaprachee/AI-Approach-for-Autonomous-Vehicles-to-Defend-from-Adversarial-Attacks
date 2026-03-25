@@ -263,3 +263,7 @@ The following arguments are used whem generating adversarial images with `gen_tr
 - `--learning_rate`         Learning rate for iterative adversarial attacks (default: read from constants).
 - `--adv_strength`          Adversarial strength for non-iterative adversarial attacks (default: read from constants).
 - `--adversarial_root`      Path containing adversarial images.
+## 📄 Publication
+This work has been published in:
+*Proceedings of the International Conference on Intelligent Cyber-Physical Systems*  
+[Read the paper](https://link.springer.com/chapter/10.1007/978-981-16-7136-4_17)
